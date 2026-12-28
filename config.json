@@ -1,0 +1,11 @@
+{
+  "model": "tamil-244m",
+  "device": 0,
+  "hotkey": "<ctrl>+<alt>+t",
+  "silence_ms": 500,
+  "sensitivity": 1.0,
+  "auto_insert": true,
+  "minimize_while_dictating": true,
+  "add_space": true,
+  "restore_clipboard": true
+}
